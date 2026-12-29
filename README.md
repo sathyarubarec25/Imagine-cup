@@ -1,6 +1,6 @@
-# MATH-WORK
+# IMAGINE CUP
 Exploring software development, learning new technologies, and building my programming skills through the Microsoft Imagine Cup
-# MATHWORK-Week1
+# IMAGINE CUP-Week1
 
 My learning journey and initial progress in the Microsoft Imagine Cup challenge.
 
