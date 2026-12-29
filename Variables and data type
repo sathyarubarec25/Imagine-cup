@@ -1,0 +1,19 @@
+
+name = "Sathyaruba"
+age = 20
+percentage = 85.5
+is_student = True
+
+# Displaying Values
+print("Name:", name)
+print("Age:", age)
+print("Percentage:", percentage)
+print("Student:", is_student)
+
+# User Input
+student_name = input("Enter your name: ")
+mark = int(input("Enter your mark: "))
+
+# Displaying Input
+print("Welcome", student_name)
+print("Your mark is:", mark)
