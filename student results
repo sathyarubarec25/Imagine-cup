@@ -1,0 +1,22 @@
+# Day 3 - Student Result Management
+
+print("STUDENT RESULT MANAGEMENT")
+
+name = input("Enter Student Name: ")
+reg_no = input("Enter Register Number: ")
+
+maths = int(input("Enter Maths Mark: "))
+physics = int(input("Enter Physics Mark: "))
+chemistry = int(input("Enter Chemistry Mark: "))
+
+total = maths + physics + chemistry
+average = total / 3
+
+print("\n------ STUDENT REPORT ------")
+print("Name:", name)
+print("Register Number:", reg_no)
+print("Maths:", maths)
+print("Physics:", physics)
+print("Chemistry:", chemistry)
+print("Total:", total)
+print("Average:", average)
